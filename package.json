@@ -1,6 +1,10 @@
 {
   "name": "bc250-perf-profile-switcher",
   "version": "1.3.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mix3d/bc250-perf-profile-switcher.git"
+  },
   "description": "Set the BC-250 GPU max clock live via a slider and custom profiles, driving the cyan-skillfish-smu governor.",
   "type": "module",
   "scripts": {
